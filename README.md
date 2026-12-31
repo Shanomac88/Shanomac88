@@ -13,6 +13,13 @@ Ich suche den Einstieg in den IT-Support oder die Junior-Systemadministration. I
 | [DNS-Infrastruktur](https://github.com/Shanomac88/dns-adguard-unbound-dnscrypt-tor) | Wie AdGuard Home, Unbound und dnscrypt-proxy Anfragen verarbeiten und wie ich Fehler eingrenze |
 | [OPNsense und Dual-WAN](https://github.com/Shanomac88/proxmox-homelab/blob/main/docs/opnsense.md) | Netzwerksegmentierung, Ausfallsicherung und die Diagnose sporadischer Verbindungsabbrüche |
 
+## Sailfish OS
+
+| Projekt | Was ich entwickelt habe |
+| --- | --- |
+| [HomeControl Pro](https://github.com/Shanomac88/homecontrol-pro) | Native Qt/QML-App mit Kalender, Aufgaben und Einkaufslisten. Bei kurzen Verbindungsfehlern bleiben bereits geladene Inhalte verfügbar. |
+| [Jolla Build Factory](https://github.com/Shanomac88/jolla-build-factory) | Build-Workflow für native ARM64-RPMs mit versionierten Quellen, Build-Warteschlange und Paketprüfung. |
+
 ## Lernprojekt
 
 Für mein [Enterprise Security Lab](https://github.com/Shanomac88/enterprise-security-lab) habe ich eine VMware-Umgebung mit 14 virtuellen Maschinen konzipiert. Der Schwerpunkt liegt auf Active Directory, Zertifikatsdiensten und zentraler Protokollauswertung mit Wazuh.
