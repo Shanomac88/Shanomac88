@@ -7,9 +7,20 @@ Ich suche den Einstieg in den IT-Support oder die Junior-Systemadministration. I
 
 ## Drei Arbeitsproben
 
-- [Enterprise Security Lab · Zugriff auf eine Datei prüfen](https://github.com/Shanomac88/enterprise-security-lab) – acht Fälle ohne VMware simulieren oder mit drei VMs den ersten Teil des Labors aufbauen.
+- [Enterprise Security Lab · Zugriff auf eine Datei prüfen](https://github.com/Shanomac88/enterprise-security-lab) – acht Fälle ohne VMware simulieren oder den Dateifall in einem isolierten Labornetz nachbauen.
 - [Verbindungsabbrüche mit OPNsense untersuchen](https://github.com/Shanomac88/proxmox-homelab/blob/main/docs/opnsense.md) – meine Prüfschritte und ein Beispielprotokoll für die Fehlersuche.
 - [HomeControl Pro · Quellcode und sechs Tests](https://github.com/Shanomac88/homecontrol-pro) – wie sich Vorräte und Packungsgrößen auf den Wocheneinkauf auswirken.
+
+## Wo kann ich direkt anfangen?
+
+| Was du ausprobieren möchtest | Erster Schritt | Woran du erkennst, dass es klappt |
+| --- | --- | --- |
+| Zugriffsrechte in einem kleinen Unternehmensnetz verstehen | [Security Lab und Offline-Simulation](https://github.com/Shanomac88/enterprise-security-lab#simulation) | Acht Fälle liefern unterschiedliche, erwartete Zugriffs- und Fehlerbefunde. |
+| Eine DNS-Antwort lesen | [Kurzübung mit Unbound](https://github.com/Shanomac88/dns-adguard-unbound-dnscrypt-tor/blob/main/DNS-Labor.md) | Du kannst eine gültige Antwort, einen fehlenden Namen und einen nicht erreichbaren Server unterscheiden. |
+| Ein Gastnetz abtrennen und Daten wiederherstellen | [Proxmox und OPNsense vom Kabel zum Restore](https://github.com/Shanomac88/proxmox-homelab/blob/main/Betrieb.md) | Ein Gast kann surfen, die Verwaltung bleibt gesperrt und eine Testdatei lässt sich zurückholen. |
+| Die Familien-App und ihre Anbindungen verstehen | [HomeControl mit Bildern und Testfällen](https://github.com/Shanomac88/homecontrol-pro/blob/main/Bedienung.md) | Du kannst Kalender, Chat, Standortfreigabe und den ausführbaren Wochenplaner getrennt nachvollziehen. |
+| Eine Sailfish-App paketieren | [Jolla-Paketbau](https://github.com/Shanomac88/jolla-build-factory/blob/main/Paketbau.md) | Der Inhalt eines ARM64-RPM stimmt mit der eingereichten Quelle überein. |
+| Eine kleine Website lokal öffnen | [sjasa.de im Browser](https://github.com/Shanomac88/sjasa-de) | Die Startseite und die Antwort des lokalen Webservers zeigen den erwarteten Inhalt. |
 
 ## Anleitungen zum Nachbauen
 
