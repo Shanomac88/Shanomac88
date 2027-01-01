@@ -5,7 +5,12 @@ Mainz, Deutschland · [LinkedIn](https://www.linkedin.com/in/shane-murray-a96aa8
 
 Ich suche den Einstieg in den IT-Support oder die Junior-Systemadministration. In meinem Homelab betreibe ich Linux-Dienste, virtuelle Maschinen und ein segmentiertes Netzwerk. In einem früheren Dual-WAN-Projekt habe ich Gateway-Meldungen mit Schnittstellenprotokollen verglichen und so die Ursache sporadischer Abbrüche auf ein Treiberproblem eingegrenzt.
 
-## Drei Arbeitsproben
+## Technische Arbeitsproben
+
+- **Security Lab** · Der Aufbauplan erklärt die Abhängigkeiten und [die Installationsmatrix](https://github.com/Shanomac88/enterprise-security-lab/blob/main/Installationsmatrix.md) führt alle 14 Gäste mit Erstprüfung auf.
+- **Proxmox und OPNsense** · [Bestandsaufbau und Testaufbau](https://github.com/Shanomac88/proxmox-homelab/blob/main/Bestand-und-Nachbau.md) zeigen Verkabelung, VLANs und Prüfwege. Im Betriebsleitfaden folgt der Wiederherstellungstest.
+
+### Drei Aufgaben zum Ausprobieren
 
 - [Enterprise Security Lab · Zugriff auf eine Datei prüfen](https://github.com/Shanomac88/enterprise-security-lab) – acht Fälle ohne VMware simulieren oder den Dateifall in einem isolierten Labornetz nachbauen.
 - [Verbindungsabbrüche mit OPNsense untersuchen](https://github.com/Shanomac88/proxmox-homelab/blob/main/docs/opnsense.md) – meine Prüfschritte und ein Beispielprotokoll für die Fehlersuche.
@@ -53,6 +58,4 @@ Für mein [Enterprise Security Lab](https://github.com/Shanomac88/enterprise-sec
 
 Eine kleine [statische Website](https://github.com/Shanomac88/sjasa-de) ist im Aufbau. Die Anleitung zeigt, wie sich die Startseite lokal testen lässt.
 
-## Was ich aus der Gastronomie mitbringe
-
-In über 15 Jahren als Assistant Manager habe ich Teams geführt und bei Störungen von Kassensystemen und Netzwerkverbindungen mit externen IT-Dienstleistern zusammengearbeitet. Dabei habe ich gelernt, unter Zeitdruck Prioritäten zu setzen und technische Probleme für unterschiedliche Ansprechpartner verständlich zu beschreiben.
+Aus der Systemgastronomie bringe ich Teamleitung und Erfahrung in der Koordination von Störungen mit.
